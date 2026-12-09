@@ -3,6 +3,10 @@ dist/
 /native/bench
 /native/service
 /native/test-cpu
+/native/network_sim
+/native/network_layout
+/native/network_sim_asan
+/native/network_layout_asan
 
 # PINRU annotation baseline
 node_modules/
@@ -11,3 +15,7 @@ node_modules/
 .env.*
 !.env.example
 !.env.sample
+
+# Python bytecode
+__pycache__/
+*.pyc
